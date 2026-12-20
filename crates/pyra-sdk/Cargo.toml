@@ -1,0 +1,12 @@
+[package]
+name = "pyra-sdk"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Plugin SDK, settings schema, and hook abstractions for Pyra (Discord Phoenix)"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true

@@ -1,0 +1,27 @@
+name: Release PyraManager
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build-release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Run Tests
+        run: cargo test --workspace
+      - name: Build PyraManager Release Binary
+        run: |
+          cargo build --release -p pyra-manager
+          $ver = "${{ github.ref_name }}".TrimStart('v')
+          Copy-Item "target\release\PyraManager.exe" "PyraManager-$ver.exe"
+      - name: Upload Release Asset
+        uses: softprops/action-gh-release@v2
+        with:
+          files: PyraManager-*.exe

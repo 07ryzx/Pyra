@@ -1,0 +1,16 @@
+[package]
+name = "pyra-plugins"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "26+ built-in Rust plugins for Pyra (Discord Phoenix)"
+
+[dependencies]
+pyra-sdk = { path = "../pyra-sdk" }
+pyra-core = { path = "../pyra-core" }
+serde.workspace = true
+serde_json.workspace = true
+regex.workspace = true
+url.workspace = true
+chrono.workspace = true

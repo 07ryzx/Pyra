@@ -1,0 +1,31 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/pyra-sdk",
+    "crates/pyra-theming",
+    "crates/pyra-core",
+    "crates/pyra-plugins",
+    "crates/pyra-injector",
+    "crates/pyra-cli",
+    "crates/pyra-manager",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+authors = ["Pyra Contributors"]
+license = "MIT"
+description = "Pyra: Rust Plugins, Themes, and CSS Styling modification for Discord Phoenix"
+repository = "https://github.com/07ryzx/Pyra"
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+tracing = "0.1"
+url = "2.5"
+regex = "1.11"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4.5", features = ["derive"] }
+dirs = "6.0"
+eframe = { version = "0.30", default-features = true }

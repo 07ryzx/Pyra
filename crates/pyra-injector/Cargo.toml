@@ -1,0 +1,14 @@
+[package]
+name = "pyra-injector"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Non-destructive Discord Phoenix discovery, install, uninstall, and repair for Pyra"
+
+[dependencies]
+pyra-core = { path = "../pyra-core" }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+dirs.workspace = true

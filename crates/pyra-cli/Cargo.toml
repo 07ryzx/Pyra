@@ -1,0 +1,20 @@
+[package]
+name = "pyra-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "CLI and interactive demo runner for Pyra (Discord Phoenix)"
+
+[[bin]]
+name = "pyra"
+path = "src/main.rs"
+
+[dependencies]
+pyra-sdk = { path = "../pyra-sdk" }
+pyra-theming = { path = "../pyra-theming" }
+pyra-core = { path = "../pyra-core" }
+pyra-plugins = { path = "../pyra-plugins" }
+pyra-injector = { path = "../pyra-injector" }
+clap.workspace = true
+serde_json.workspace = true

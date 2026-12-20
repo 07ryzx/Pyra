@@ -1,0 +1,19 @@
+[package]
+name = "pyra-manager"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Borderless Discord-styled GUI installer for Pyra (Install, Uninstall, Repair)"
+
+[[bin]]
+name = "PyraManager"
+path = "src/main.rs"
+
+[dependencies]
+eframe.workspace = true
+pyra-core = { path = "../pyra-core" }
+pyra-plugins = { path = "../pyra-plugins" }
+pyra-injector = { path = "../pyra-injector" }
+pyra-theming = { path = "../pyra-theming" }
+dirs.workspace = true
